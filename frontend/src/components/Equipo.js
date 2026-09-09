@@ -103,7 +103,6 @@ const INTEGRANTES = [
         linkedinUrl: "https://www.linkedin.com/in/ali-v-tovar/",
         fotoUrl: aliFoto
       },
-      { nombre: "Sebastian Estraviz", rol: "Testing QA", avatarColor: "#8b5cf6" },
       { 
         nombre: "Jesus Augusto Parra Capdevielle", 
         rol: "Testing QA", 
